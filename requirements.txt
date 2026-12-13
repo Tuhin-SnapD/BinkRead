@@ -1,5 +1,5 @@
 Flask==2.3.3
-transformers==4.35.2
+transformers==5.10.1
 torch==2.1.1
 PyMuPDF==1.23.8
 Werkzeug==2.3.7
